@@ -1,11 +1,11 @@
-How much time did you spend on hour of code?
-4 days
-Any challenges that came up over the week?
-Time issues
-Did you attend office hours this week?
-No
-Did you send any questions as screencasts this week?
-No
+1.How much time did you spend on hour of code?
+* 4 days
+1. Any challenges that came up over the week?
+* Time issues
+1. Did you attend office hours this week?
+* No
+1. Did you send any questions as screencasts this week?
+* No
 Were the mentors’ responses to your questions helpful?
 Any questions about the homework or anything you would like greater clarity on?
 None
