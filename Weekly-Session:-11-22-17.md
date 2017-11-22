@@ -1,5 +1,5 @@
 1. How much time did you spend on hour of code? 
- * 4 days
+ * 5 days
 1. Any challenges that came up over the week? 
  * Time issue
 1. Did you attend office hours this week? 
